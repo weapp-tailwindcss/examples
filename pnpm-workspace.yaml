@@ -1,0 +1,21 @@
+packages:
+  - .
+
+catalogs:
+  tailwindcss4:
+    tailwindcss: ^4.3.5
+  tailwindcssPatch:
+    tailwindcss-patch: 10.0.2
+  typesNode2410:
+    '@types/node': ^26.6.12
+  tsx:
+    tsx: ^4.23.16
+  typescript59:
+    typescript: ^6.0.3
+  vitest:
+    vitest: ~5.1.2
+
+allowBuilds:
+  esbuild: true
+
+minimumReleaseAge: 0
